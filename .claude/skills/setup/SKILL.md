@@ -11,7 +11,7 @@ About 15 minutes. Friendly and quick, one question at a time, each with a short 
 In one message: what will happen (check their tools, 7 questions, learn their voice, a first test), and the one rule: you prepare, they decide what leaves.
 
 ## 2. Check their tools
-Try each connector that answers with one small read: email (search 1 thread), calendar (today's events), notes and documents (Notion, Google Drive), chat (Slack, Teams), tasks (ClickUp, Asana, Linear…), meeting notes (Fathom, Fireflies…). Show a short table of what works. Write it in `context/tools.md`. For tools they use that aren't connected, tell them where to connect them (the Claude app's connector settings) and carry on. Setup works with no connector at all.
+Try each connector that answers with one small read: email (search 1 thread), calendar (today's events), notes and documents (Notion, Google Drive), chat (Slack, Teams), tasks (ClickUp, Asana, Linear…), meeting notes (Fathom, Fireflies…). Show a short table of what works. Write it in `context/tools.md`. For tools they use that aren't connected, tell them where to connect them (Claude app → Settings → Plugins → Connectors) and carry on. Setup works with no connector at all.
 
 ## 3. The interview
 Use what you found in their tools to suggest answers ("Your calendar shows a weekly team call. Is that your main team?").
@@ -35,4 +35,4 @@ If email is connected, read 15 to 30 of their **sent** emails from the last 3 mo
 Tell them to ask, in a new message: "What should I focus on this week?" Answer from their files and tools, naming real goals, people and dates. Then run `checkup` once and show the result.
 
 ## 7. What's next
-The commands to try first ("Plan my day", "Do my inbox", "Weekly review"), and offer to schedule "Plan my day" each morning in the Claude app (More → Scheduled). Create nothing without their yes.
+The commands to try first ("Plan my day", "Do my inbox", "Weekly review"), and offer to schedule "Plan my day" each morning: in the Claude app, More → Scheduled → New → Set up manually, then under Advanced settings turn on "Only on this computer" and pick this folder (a cloud task can't see local files). It runs only while the computer is on and awake. Create nothing without their yes.

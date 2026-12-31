@@ -10,7 +10,7 @@ It works for anyone: students, employees, creators, freelancers, business owners
 | **Knows** | Who you are, your goals, the people around you, how you write | `context/`, `decisions/` |
 | **Reaches** | The tools it can read: email, calendar, notes, chat, tasks | Connectors in the Claude app, listed in `context/tools.md` |
 | **Does** | The jobs it finishes for you | Commands in `.claude/skills/` |
-| **Runs** | What happens without you asking | Scheduled tasks in the Claude app |
+| **Runs** | What happens without you asking | Scheduled tasks in the Claude app (with "Only on this computer" on) |
 
 Each layer needs the one before it. Say "Checkup" any time to see where you stand and what to do next.
 
@@ -18,7 +18,7 @@ Each layer needs the one before it. Say "Checkup" any time to see where you stan
 1. Install the [Claude desktop app](https://claude.ai/download) and sign in. The Code tab needs a paid plan.
 2. On this page, click **Code → Download ZIP** and unzip it into your Documents folder.
 3. In the Claude app, open the **Code** tab, click the folder name under the message box, choose **Open a folder** and pick the unzipped folder. Click **Trust workspace**.
-4. In the app's settings, open **Connectors** and turn on your email and calendar. Notes, chat and task tools are optional.
+4. In the app's settings, open **Plugins → Connectors** and turn on your email and calendar. Notes, chat and task tools are optional.
 5. Type **Set me up**.
 
 ## Commands
